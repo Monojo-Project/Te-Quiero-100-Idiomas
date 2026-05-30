@@ -28,7 +28,7 @@ el más bonito es compartir la vida contigo.
 Y entre todos los idiomas que aprendí hoy,
 mi frase favorita sigue siendo:
 te quiero.
-"""
+""" # Un poema que se muestra en el final
 
 
 import os
